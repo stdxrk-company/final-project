@@ -5,6 +5,7 @@
   "scripts": {
     "test": "jest --reporters=jest-junit",
     "build": "npm run compile",
+    "prod": "npm run compile",
     "compile": "sass src/styles/style.scss src/dist/style.css --no-source-map && sass src/styles/style.scss src/dist/style.min.css --style=compressed --no-source-map",
     "lint": "stylelint \"src/styles/**/*.scss\"",
     "format": "prettier --write \"src/**/*.{html,scss,css,json}\""

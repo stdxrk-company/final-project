@@ -28,8 +28,21 @@
     width: 480px;
     height: 800px;
     padding: 0;
-    background-size: 1200px 800px;
-    background-position: -482px 0;
+    background-size: cover;
+    background-position: center;
+
+    &__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.55) 0%,
+        rgba(0, 0, 0, 0.45) 60%,
+        rgba(0, 0, 0, 0.6) 100%
+      );
+      z-index: 1;
+      pointer-events: none;
+    }
 
     &__top {
       position: absolute;
@@ -40,6 +53,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      z-index: 4;
     }
 
     &__brand {
@@ -62,6 +76,7 @@
       inset: 0;
       display: block;
       transform: none;
+      z-index: 2;
     }
 
     &__block {
@@ -74,43 +89,46 @@
 
     &__logo {
       position: absolute;
-      left: 36.25%;
-      top: 182px;
-      width: 140px;
-      height: 123px;
+      left: 50%;
+      transform: translateX(-50%);
+      top: 140px;
+      width: 150px;
+      height: 132px;
       margin: 0;
+      z-index: 3;
     }
 
     &__title {
       position: absolute;
-      left: 19.375%;
-      top: 324px;
-      width: 62.785%;
-      height: 153.3px;
+      left: 50%;
+      transform: translateX(-50%);
+      top: 310px;
+      width: 78%;
       margin: 0;
       font-family: "Russo One", sans-serif;
       font-style: normal;
       font-weight: 400;
       font-size: 48px;
-      line-height: 69px;
+      line-height: 56px;
       text-align: center;
       color: #fff;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
     }
 
     &__text {
       position: absolute;
-      left: 16.25%;
-      top: 588px;
-      width: 69.292%;
-      height: 72.75px;
+      left: 50%;
+      transform: translateX(-50%);
+      top: 390px;
+      width: 78%;
       margin: 0;
       font-family: "Source Sans Pro", sans-serif;
       font-style: normal;
       font-weight: 400;
-      font-size: 24px;
-      line-height: 32px;
+      font-size: 18px;
+      line-height: 26px;
       text-align: center;
-      color: #fff;
+      color: rgba(255, 255, 255, 0.95);
     }
   }
 
@@ -136,6 +154,7 @@
 
     &--active {
       transform: scale(1.02);
+      z-index: 5;
     }
   }
 
@@ -154,6 +173,7 @@
 
     &--active {
       transform: translateY(0);
+      z-index: 6;
     }
 
     &__list {
@@ -204,28 +224,29 @@
 
     &__title {
       position: absolute;
-      left: 13.75%;
+      left: 50%;
+      transform: translateX(-50%);
       top: 107px;
-      width: 76.458%;
-      height: 261px;
+      width: 84%;
       margin: 0;
       font-family: "Russo One", sans-serif;
-      font-size: 32px;
-      line-height: 38px;
+      font-size: 34px;
+      line-height: 40px;
       text-align: center;
       color: #4e494a;
     }
 
     &__lead {
       position: absolute;
-      left: 0;
+      left: 50%;
+      transform: translateX(-50%);
       top: 343px;
-      width: 100%;
-      height: 81px;
+      width: 84%;
+      height: auto;
       margin: 0;
       font-family: "Source Sans Pro", sans-serif;
-      font-size: 24px;
-      line-height: 32px;
+      font-size: 18px;
+      line-height: 26px;
       text-align: center;
       color: #464547;
     }
@@ -250,25 +271,26 @@
 
     &__paragraph:nth-child(1) {
       left: 5.625%;
-      top: 476px;
-      width: 92.708%;
-      height: 183px;
+      top: 425px;
+      width: 89.6%;
+      height: 200px;
     }
 
     &__paragraph:nth-child(2) {
       left: 5.625%;
-      top: 683px;
+      top: 615px;
       width: 89.583%;
-      height: 129px;
+      height: 160px;
     }
 
     &__button {
       position: absolute;
-      left: 38.125%;
-      top: 861px;
-      width: 115px;
-      height: 38px;
-      border-radius: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      top: 805px;
+      width: 120px;
+      height: 40px;
+      border-radius: 20px;
       font-family: "Oswald", sans-serif;
     }
   }

@@ -74,7 +74,8 @@ img {
   height: 800px;
   margin: 0;
   padding: 38px 90px 60px;
-  background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
     url("../../assets/pexels-ono-kosuki-5974245 1.png");
   background-size: cover;
   background-position: center;
@@ -156,7 +157,6 @@ img {
     color: rgba(255, 255, 255, 0.92);
   }
 }
-
 
 .nav {
   &__list {
@@ -293,7 +293,8 @@ img {
   width: 1200px;
   height: 800px;
   padding: 90px 40px 70px;
-  background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
     url("../../assets/pexels-tima-miroshnichenko-6790037 1.png");
   background-size: cover;
   background-position: center;
