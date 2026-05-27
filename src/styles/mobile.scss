@@ -1,0 +1,418 @@
+@import "~@fortawesome/fontawesome-free/css/all.min.css";
+@media (max-width: 480px) {
+  body {
+    overflow-x: hidden;
+    background: #fff;
+    font-family: "Source Sans Pro", sans-serif;
+  }
+
+  img {
+    width: auto;
+    height: auto;
+  }
+
+  .page__wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    min-width: 320px;
+    height: 2715px;
+    margin: 0 auto;
+    background: #fff;
+  }
+
+  .hero {
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 480px;
+    height: 800px;
+    padding: 0;
+    background-size: 1200px 800px;
+    background-position: -482px 0;
+
+    &__top {
+      position: absolute;
+      left: 27px;
+      top: 41px;
+      width: calc(100% - 54px);
+      height: 15.24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    &__brand {
+      width: 91px;
+      height: 13.24px;
+      font-family: "Source Sans Pro", sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 16px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    &__nav {
+      display: none;
+    }
+
+    &__content {
+      position: absolute;
+      inset: 0;
+      display: block;
+      transform: none;
+    }
+
+    &__block {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    &__logo {
+      position: absolute;
+      left: 36.25%;
+      top: 182px;
+      width: 140px;
+      height: 123px;
+      margin: 0;
+    }
+
+    &__title {
+      position: absolute;
+      left: 19.375%;
+      top: 324px;
+      width: 62.785%;
+      height: 153.3px;
+      margin: 0;
+      font-family: "Russo One", sans-serif;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 48px;
+      line-height: 69px;
+      text-align: center;
+      color: #fff;
+    }
+
+    &__text {
+      position: absolute;
+      left: 16.25%;
+      top: 588px;
+      width: 69.292%;
+      height: 72.75px;
+      margin: 0;
+      font-family: "Source Sans Pro", sans-serif;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 32px;
+      text-align: center;
+      color: #fff;
+    }
+  }
+
+  .burger {
+    position: relative;
+    flex: 0 0 22px;
+    z-index: 4;
+    display: flex;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: transparent;
+    width: 22px;
+    height: 13.24px;
+    color: #fff;
+
+    &__icon {
+      font-size: 13px;
+      line-height: 1;
+      font-style: normal;
+    }
+
+    &--active {
+      transform: scale(1.02);
+    }
+  }
+
+  .mobile-menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    display: flex;
+    width: 100%;
+    max-width: 480px;
+    padding: 82px 24px 30px;
+    background: rgba(12, 12, 12, 0.96);
+    transform: translateY(-120%);
+    transition: transform 0.35s ease;
+
+    &--active {
+      transform: translateY(0);
+    }
+
+    &__list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    &__link {
+      padding-bottom: 4px;
+      border-bottom: 1px solid transparent;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #fff;
+
+      &:hover {
+        border-color: #fff;
+      }
+    }
+  }
+
+  .content {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+  }
+
+  .intro {
+    position: absolute;
+    left: 0;
+    top: 800px;
+    width: 100%;
+    max-width: 480px;
+    height: 990px;
+    background: #e9dac6;
+
+    &__inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      text-align: center;
+    }
+
+    &__title {
+      position: absolute;
+      left: 13.75%;
+      top: 107px;
+      width: 76.458%;
+      height: 261px;
+      margin: 0;
+      font-family: "Russo One", sans-serif;
+      font-size: 32px;
+      line-height: 38px;
+      text-align: center;
+      color: #4e494a;
+    }
+
+    &__lead {
+      position: absolute;
+      left: 0;
+      top: 343px;
+      width: 100%;
+      height: 81px;
+      margin: 0;
+      font-family: "Source Sans Pro", sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      text-align: center;
+      color: #464547;
+    }
+
+    &__columns {
+      position: absolute;
+      inset: 0;
+      display: block;
+      margin: 0;
+      padding: 0;
+      text-align: left;
+    }
+
+    &__paragraph {
+      position: absolute;
+      margin: 0;
+      font-family: "Source Sans Pro", sans-serif;
+      font-size: 16px;
+      line-height: 22px;
+      color: #000;
+    }
+
+    &__paragraph:nth-child(1) {
+      left: 5.625%;
+      top: 476px;
+      width: 92.708%;
+      height: 183px;
+    }
+
+    &__paragraph:nth-child(2) {
+      left: 5.625%;
+      top: 683px;
+      width: 89.583%;
+      height: 129px;
+    }
+
+    &__button {
+      position: absolute;
+      left: 38.125%;
+      top: 861px;
+      width: 115px;
+      height: 38px;
+      border-radius: 18px;
+      font-family: "Oswald", sans-serif;
+    }
+  }
+
+  .culture {
+    position: absolute;
+    left: 0;
+    top: 1773px;
+    width: 100%;
+    max-width: 480px;
+    height: 727px;
+    padding: 0;
+    background-size: 1091px 727px;
+    background-position: -248px 0;
+
+    &__content {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    &__title {
+      position: absolute;
+      left: 0;
+      top: 68px;
+      width: 100%;
+      height: 138px;
+      margin: 0;
+      font-family: "Russo One", sans-serif;
+      font-size: 37px;
+      line-height: 56px;
+      text-align: center;
+      transform: none;
+    }
+
+    &__play {
+      position: absolute;
+      left: 35.417%;
+      top: 248px;
+      width: 143px;
+      height: 143px;
+      transform: none;
+    }
+
+    &__play-image {
+      width: 143px;
+      height: 143px;
+    }
+
+    &__text {
+      position: absolute;
+      left: 10.625%;
+      top: 486px;
+      width: 78.75%;
+      height: 121px;
+      margin: 0;
+      font-family: "Source Sans Pro", sans-serif;
+      font-size: 24px;
+      line-height: 32px;
+      text-align: center;
+      transform: none;
+    }
+  }
+
+  .footer {
+    position: absolute;
+    left: 0;
+    top: 2426px;
+    width: 100%;
+    max-width: 493px;
+    height: 292px;
+    background: #000;
+    overflow: hidden;
+
+    &__item--left {
+      left: 27.5%;
+      top: 156px;
+      width: 44.792%;
+      text-align: center;
+    }
+
+    &__item--center {
+      left: 40.417%;
+      top: 25px;
+      width: 19.167%;
+      height: 98px;
+      text-align: center;
+    }
+
+    &__item--right {
+      left: 26.042%;
+      top: 235px;
+      width: 50.625%;
+      text-align: center;
+    }
+
+    &__logo {
+      position: absolute;
+      left: 0.833%;
+      top: 0;
+      width: 68px;
+      height: 60px;
+      animation: logo-rotate 9s linear infinite;
+    }
+
+    &__brand {
+      position: absolute;
+      left: -1.042%;
+      top: 82px;
+      width: 92px;
+      height: 16px;
+      margin: 0;
+      font-family: "Source Sans Pro", sans-serif;
+      font-size: 16px;
+      line-height: 16px;
+      letter-spacing: 0.2em;
+      text-align: center;
+    }
+
+    &__meta {
+      margin: 0;
+      width: 100%;
+      font-family: "Source Sans Pro", sans-serif;
+      text-align: center;
+      color: #fff;
+    }
+
+    &__mail {
+      position: absolute;
+      left: 9.167%;
+      top: 38px;
+      width: 29.583%;
+      margin: 0;
+      font-family: "Source Sans Pro", sans-serif;
+      text-align: center;
+      color: #fff;
+    }
+
+    &__copy {
+      margin: 0;
+      width: 100%;
+      font-family: "Source Sans Pro", sans-serif;
+      text-align: center;
+      color: #fff;
+    }
+  }
+}
