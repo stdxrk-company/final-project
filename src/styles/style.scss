@@ -92,7 +92,9 @@ img {
     position: relative;
     z-index: 1;
     min-height: 800px;
+
     @include container;
+
     padding: 20px 90px;
     display: flex;
     flex-direction: column;
@@ -118,6 +120,7 @@ img {
 
     gap: 18px;
     text-align: center;
+
     /* center vertically within the hero by using auto margins */
     margin: auto 0;
   }
@@ -269,7 +272,8 @@ img {
   min-height: 800px;
   background:
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-    url("../../assets/pexels-tima-miroshnichenko-6790037 1.png") center/cover no-repeat;
+    url("../../assets/pexels-tima-miroshnichenko-6790037 1.png") center/cover
+      no-repeat;
   color: $color-white;
   overflow: hidden;
 

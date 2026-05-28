@@ -21,7 +21,7 @@
   <body class="page" id="top">
     <div class="layout layout--desktop">
       <div class="page__wrapper page__wrapper--desktop">
-        <header class="hero hero--desktop">
+        <header class="hero hero--desktop" aria-label="Desktop header">
           <div class="hero__inner">
             <div class="hero__top">
               <a class="hero__brand" href="#top">PROJECT</a>
@@ -62,8 +62,8 @@
           </div>
         </header>
 
-        <main class="content content--desktop" id="projects-desktop">
-          <section class="intro intro--desktop" id="about-desktop">
+        <main class="content content--desktop" id="projects-desktop" aria-label="Desktop main">
+          <article class="intro intro--desktop" id="about-desktop">
             <div class="intro__inner">
               <h2 class="intro__title">
                 This is the Section Headline,<br />
@@ -86,7 +86,7 @@
 
               <button class="intro__button" type="button">READ MORE</button>
             </div>
-          </section>
+          </article>
 
           <section class="culture culture--desktop" id="stories-desktop">
             <div class="culture__inner">
@@ -109,7 +109,7 @@
           </section>
         </main>
 
-        <footer class="footer footer--desktop" id="contact-desktop">
+        <footer class="footer footer--desktop" id="contact-desktop" aria-label="Desktop footer">
           <div class="footer__inner">
             <div class="footer__block footer__block--left">
               <p class="footer__meta">123 Street,</p>
@@ -138,7 +138,7 @@
 
     <div class="layout layout--mobile">
       <div class="page__wrapper page__wrapper--mobile">
-        <header class="hero hero--mobile">
+        <header class="hero hero--mobile" aria-label="Mobile header">
           <div class="hero__inner">
             <div class="hero__topbar">
               <a class="hero__brand" href="#top">PROJECT</a>
@@ -195,8 +195,8 @@
           </div>
         </header>
 
-        <main class="content content--mobile" id="projects-mobile">
-          <section class="intro intro--mobile" id="about-mobile">
+        <div class="content content--mobile" id="projects-mobile" role="main" aria-label="Mobile main">
+          <article class="intro intro--mobile" id="about-mobile">
             <div class="intro__inner">
               <h2 class="intro__title">
                 This is the Section Headline,<br />
@@ -239,10 +239,10 @@
                 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
               </p>
             </div>
-          </section>
-        </main>
+          </article>
+        </div>
 
-        <footer class="footer footer--mobile" id="contact-mobile">
+        <footer class="footer footer--mobile" id="contact-mobile" aria-label="Mobile footer">
           <div class="footer__inner">
             <div class="footer__block footer__block--left">
               <p class="footer__meta">123 Street,</p>
