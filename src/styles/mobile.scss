@@ -1,160 +1,111 @@
-@import "~@fortawesome/fontawesome-free/css/all.min.css";
-@media (max-width: 480px) {
-  body {
-    overflow-x: hidden;
-    background: #fff;
-    font-family: "Source Sans Pro", sans-serif;
+@media (width <= 600px) {
+  .layout--desktop {
+    display: none;
   }
 
-  img {
-    width: auto;
-    height: auto;
+  .layout--mobile {
+    display: block;
   }
 
-  .page__wrapper {
-    position: relative;
+  .page__wrapper--mobile {
     width: 100%;
-    max-width: 480px;
     min-width: 320px;
-    height: 2715px;
     margin: 0 auto;
-    background: #fff;
+    overflow-x: hidden;
   }
 
-  .hero {
-    position: absolute;
-    left: 0;
-    top: 2px;
-    width: 480px;
-    height: 800px;
-    padding: 0;
-    background-size: cover;
-    background-position: center;
+  .hero--mobile {
+    position: relative;
+    min-height: 800px;
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.45)),
+      url("../../assets/pexels-ono-kosuki-5974245 1.png") center/cover no-repeat;
+    color: #fff;
+    overflow: hidden;
 
-    &__overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        180deg,
-        rgba(0, 0, 0, 0.55) 0%,
-        rgba(0, 0, 0, 0.45) 60%,
-        rgba(0, 0, 0, 0.6) 100%
-      );
-      z-index: 1;
-      pointer-events: none;
+    .hero__inner {
+      position: relative;
+      min-height: 800px;
+      padding: 41px 27px 36px;
+      display: flex;
+      flex-direction: column;
     }
 
-    &__top {
-      position: absolute;
-      left: 27px;
-      top: 41px;
-      width: calc(100% - 54px);
-      height: 15.24px;
+    .hero__topbar {
+      position: relative;
+      z-index: 3;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      z-index: 4;
+      gap: 16px;
     }
 
-    &__brand {
-      width: 91px;
-      height: 13.24px;
+    .hero__brand {
       font-family: "Source Sans Pro", sans-serif;
-      font-weight: 600;
       font-size: 20px;
-      line-height: 16px;
+      font-weight: 600;
+      line-height: 1;
       letter-spacing: 0.1em;
       text-transform: uppercase;
     }
 
-    &__nav {
-      display: none;
-    }
-
-    &__content {
-      position: absolute;
-      inset: 0;
-      display: block;
-      transform: none;
+    .hero__content {
+      position: relative;
       z-index: 2;
+      margin-top: 56px;
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      text-align: center;
     }
 
-    &__block {
-      position: absolute;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-    }
-
-    &__logo {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      top: 140px;
+    .hero__logo {
       width: 150px;
       height: 132px;
-      margin: 0;
-      z-index: 3;
+      animation: logo-zoom 5s ease-in-out infinite;
     }
 
-    &__title {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      top: 310px;
-      width: 78%;
+    .hero__title {
+      max-width: 90%;
       margin: 0;
       font-family: "Russo One", sans-serif;
-      font-style: normal;
-      font-weight: 400;
       font-size: 48px;
+      font-weight: 400;
       line-height: 56px;
       text-align: center;
-      color: #fff;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
     }
 
-    &__text {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      top: 390px;
-      width: 78%;
+    .hero__text {
+      max-width: 90%;
       margin: 0;
       font-family: "Source Sans Pro", sans-serif;
-      font-style: normal;
-      font-weight: 400;
       font-size: 18px;
       line-height: 26px;
-      text-align: center;
       color: rgba(255, 255, 255, 0.95);
     }
   }
 
   .burger {
     position: relative;
-    flex: 0 0 22px;
     z-index: 4;
-    display: flex;
-    align-self: center;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 0;
-    background: transparent;
     width: 22px;
-    height: 13.24px;
+    height: 22px;
     color: #fff;
 
     &__icon {
       font-size: 13px;
       line-height: 1;
-      font-style: normal;
     }
 
     &--active {
-      transform: scale(1.02);
-      z-index: 5;
+      transform: scale(1.05);
     }
   }
 
@@ -162,18 +113,24 @@
     position: absolute;
     top: 0;
     left: 0;
-    z-index: 3;
-    display: flex;
+    z-index: 2;
     width: 100%;
-    max-width: 480px;
-    padding: 82px 24px 30px;
+    padding: 86px 27px 28px;
     background: rgba(12, 12, 12, 0.96);
-    transform: translateY(-120%);
-    transition: transform 0.35s ease;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease,
+      visibility 0.25s ease;
 
     &--active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
       transform: translateY(0);
-      z-index: 6;
     }
 
     &__list {
@@ -186,11 +143,14 @@
     }
 
     &__link {
+      display: inline-block;
       padding-bottom: 4px;
       border-bottom: 1px solid transparent;
+      font-family: "Source Sans Pro", sans-serif;
       font-size: 13px;
       font-weight: 600;
       letter-spacing: 0.14em;
+      text-transform: uppercase;
       color: #fff;
 
       &:hover {
@@ -199,69 +159,48 @@
     }
   }
 
-  .content {
-    position: relative;
-    width: 100%;
-    max-width: 480px;
+  .content--mobile {
+    display: block;
   }
 
-  .intro {
-    position: absolute;
-    left: 0;
-    top: 800px;
-    width: 100%;
-    max-width: 480px;
-    height: 990px;
+  .intro--mobile {
     background: #e9dac6;
 
-    &__inner {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      padding: 0;
+    .intro__inner {
+      padding: 68px 24px 72px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
       text-align: center;
     }
 
-    &__title {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      top: 107px;
-      width: 84%;
+    .intro__title {
       margin: 0;
       font-family: "Russo One", sans-serif;
       font-size: 34px;
+      font-weight: 400;
       line-height: 40px;
-      text-align: center;
       color: #4e494a;
     }
 
-    &__lead {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      top: 343px;
-      width: 84%;
-      height: auto;
+    .intro__lead {
+      max-width: 100%;
       margin: 0;
       font-family: "Source Sans Pro", sans-serif;
       font-size: 18px;
       line-height: 26px;
-      text-align: center;
       color: #464547;
     }
 
-    &__columns {
-      position: absolute;
-      inset: 0;
-      display: block;
-      margin: 0;
-      padding: 0;
+    .intro__columns {
+      display: grid;
+      gap: 18px;
+      width: 100%;
       text-align: left;
     }
 
-    &__paragraph {
-      position: absolute;
+    .intro__paragraph {
       margin: 0;
       font-family: "Source Sans Pro", sans-serif;
       font-size: 16px;
@@ -269,172 +208,126 @@
       color: #000;
     }
 
-    &__paragraph:nth-child(1) {
-      left: 5.625%;
-      top: 425px;
-      width: 89.6%;
-      height: 200px;
-    }
-
-    &__paragraph:nth-child(2) {
-      left: 5.625%;
-      top: 615px;
-      width: 89.583%;
-      height: 160px;
-    }
-
-    &__button {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      top: 805px;
+    .intro__button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       width: 120px;
       height: 40px;
       border-radius: 20px;
-      font-family: "Oswald", sans-serif;
+      background: #7a4f3a;
+      color: #fff;
+      font-family: Oswald, sans-serif;
+      font-size: 14px;
+      letter-spacing: 0.1em;
     }
   }
 
-  .culture {
-    position: absolute;
-    left: 0;
-    top: 1773px;
-    width: 100%;
-    max-width: 480px;
-    height: 727px;
-    padding: 0;
-    background-size: 1091px 727px;
-    background-position: -248px 0;
+  .culture--mobile {
+    position: relative;
+    min-height: 727px;
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+      url("../../assets/pexels-tima-miroshnichenko-6790037 1.png") center/cover no-repeat;
+    color: #fff;
+    overflow: hidden;
 
-    &__content {
-      position: relative;
-      width: 100%;
-      height: 100%;
+    .culture__inner {
+      min-height: 727px;
+      padding: 72px 24px 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      text-align: center;
     }
 
-    &__title {
-      position: absolute;
-      left: 0;
-      top: 68px;
-      width: 100%;
-      height: 138px;
+    .culture__title {
       margin: 0;
       font-family: "Russo One", sans-serif;
       font-size: 37px;
+      font-weight: 400;
       line-height: 56px;
-      text-align: center;
-      transform: none;
     }
 
-    &__play {
-      position: absolute;
-      left: 35.417%;
-      top: 248px;
+    .culture__play {
+      transition: transform 0.35s ease;
+
+      &:hover {
+        transform: scale(1.06);
+      }
+    }
+
+    .culture__play-image {
       width: 143px;
       height: 143px;
-      transform: none;
+      object-fit: contain;
     }
 
-    &__play-image {
-      width: 143px;
-      height: 143px;
-    }
-
-    &__text {
-      position: absolute;
-      left: 10.625%;
-      top: 486px;
-      width: 78.75%;
-      height: 121px;
+    .culture__text {
+      max-width: 100%;
       margin: 0;
       font-family: "Source Sans Pro", sans-serif;
       font-size: 24px;
       line-height: 32px;
-      text-align: center;
-      transform: none;
     }
   }
 
-  .footer {
-    position: absolute;
-    left: 0;
-    top: 2426px;
-    width: 100%;
-    max-width: 493px;
-    height: 292px;
+  .footer--mobile {
     background: #000;
-    overflow: hidden;
+    color: #fff;
 
-    &__item--left {
-      left: 27.5%;
-      top: 156px;
-      width: 44.792%;
+    .footer__inner {
+      padding: 28px 24px 32px;
+      display: grid;
+      gap: 28px;
       text-align: center;
     }
 
-    &__item--center {
-      left: 40.417%;
-      top: 25px;
-      width: 19.167%;
-      height: 98px;
-      text-align: center;
+    .footer__block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
 
-    &__item--right {
-      left: 26.042%;
-      top: 235px;
-      width: 50.625%;
-      text-align: center;
+    .footer__block--left {
+      gap: 2px;
     }
 
-    &__logo {
-      position: absolute;
-      left: 0.833%;
-      top: 0;
+    .footer__block--center {
+      gap: 12px;
+    }
+
+    .footer__block--right {
+      align-items: center;
+    }
+
+    .footer__meta,
+    .footer__mail,
+    .footer__copy {
+      margin: 0;
+      font-family: "Source Sans Pro", sans-serif;
+      font-size: 16px;
+      line-height: 20px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .footer__mail:hover {
+      text-decoration: underline;
+    }
+
+    .footer__logo {
       width: 68px;
       height: 60px;
       animation: logo-rotate 9s linear infinite;
     }
 
-    &__brand {
-      position: absolute;
-      left: -1.042%;
-      top: 82px;
-      width: 92px;
-      height: 16px;
-      margin: 0;
+    .footer__brand {
       font-family: "Source Sans Pro", sans-serif;
       font-size: 16px;
-      line-height: 16px;
       letter-spacing: 0.2em;
-      text-align: center;
-    }
-
-    &__meta {
-      margin: 0;
-      width: 100%;
-      font-family: "Source Sans Pro", sans-serif;
-      text-align: center;
-      color: #fff;
-    }
-
-    &__mail {
-      position: absolute;
-      left: 9.167%;
-      top: 38px;
-      width: 29.583%;
-      margin: 0;
-      font-family: "Source Sans Pro", sans-serif;
-      text-align: center;
-      color: #fff;
-    }
-
-    &__copy {
-      margin: 0;
-      width: 100%;
-      font-family: "Source Sans Pro", sans-serif;
-      text-align: center;
-      color: #fff;
+      text-transform: uppercase;
     }
   }
 }

@@ -18,169 +18,279 @@
     />
     <link rel="stylesheet" href="./dist/style.css" />
   </head>
-  <body class="page">
-    <div class="page__wrapper">
-      <header class="hero">
-        <div class="hero__overlay"></div>
+  <body class="page" id="top">
+    <div class="layout layout--desktop">
+      <div class="page__wrapper page__wrapper--desktop">
+        <header class="hero hero--desktop">
+          <div class="hero__inner">
+            <div class="hero__top">
+              <a class="hero__brand" href="#top">PROJECT</a>
 
-        <div class="hero__top">
-          <a class="hero__brand" href="#">PROJECT</a>
-
-          <nav class="nav hero__nav" aria-label="Primary navigation">
-            <ul class="nav__list">
-              <li class="nav__item">
-                <a class="nav__link" href="#projects">PROJECTS</a>
-              </li>
-              <li class="nav__item">
-                <a class="nav__link nav__link--active" href="#about">ABOUT US</a>
-              </li>
-              <li class="nav__item">
-                <a class="nav__link" href="#stories">STORIES</a>
-              </li>
-              <li class="nav__item">
-                <a class="nav__link" href="#contact">CONTACT</a>
-              </li>
-            </ul>
-          </nav>
-
-          <button class="burger" type="button" aria-label="Open menu">
-            <i class="fa-solid fa-bars burger__icon" aria-hidden="true"></i>
-          </button>
-        </div>
-
-        <div class="mobile-menu">
-          <nav class="mobile-menu__nav" aria-label="Mobile navigation">
-            <ul class="mobile-menu__list">
-              <li class="mobile-menu__item">
-                <a class="mobile-menu__link" href="#projects">PROJECTS</a>
-              </li>
-              <li class="mobile-menu__item">
-                <a class="mobile-menu__link" href="#about">ABOUT US</a>
-              </li>
-              <li class="mobile-menu__item">
-                <a class="mobile-menu__link" href="#stories">STORIES</a>
-              </li>
-              <li class="mobile-menu__item">
-                <a class="mobile-menu__link" href="#contact">CONTACT</a>
-              </li>
-            </ul>
-          </nav>
-        </div>
-
-        <div class="hero__content hero__block">
-          <img
-            class="hero__logo"
-            src="../assets/wood_logo@3x 1.png"
-            alt="Project logo"
-            width="169"
-            height="149"
-          />
-
-          <h1 class="hero__title">Your Headline<br />Here</h1>
-
-          <p class="hero__text">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do
-            eiusmod.
-          </p>
-        </div>
-      </header>
-
-      <main class="content">
-        <article class="intro" id="about">
-          <div class="intro__inner">
-            <h2 class="intro__title">
-              This is the Section Headline,<br />
-              Continues to Two Lines
-            </h2>
-
-            <p class="intro__lead">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do
-              eiusmod.
-            </p>
-
-            <div class="intro__columns">
-              <p class="intro__paragraph">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-                enim ad minim veniam, quis nostrud exercitation ullamco
-                laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                irure dolor in reprehenderit in voluptate velit esse cillum
-                dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-                cupidatat non proident, sunt in culpa qui officia deserunt
-                mollit anim id est laborum. Sed ut perspiciatis unde omnis.
-              </p>
-
-              <p class="intro__paragraph">
-                Minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-                aliquip ex ea commodo consequat. Duis aute irure dolor in
-                reprehenderit in voluptate velit esse cillum dolore eu fugiat
-                nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-                sunt in culpa qui officia deserunt mollit anim id est laborum.
-              </p>
+              <nav class="nav nav--desktop" aria-label="Primary navigation">
+                <ul class="nav__list">
+                  <li class="nav__item">
+                    <a class="nav__link" href="#projects-desktop">PROJECTS</a>
+                  </li>
+                  <li class="nav__item">
+                    <a class="nav__link nav__link--active" href="#about-desktop">ABOUT US</a>
+                  </li>
+                  <li class="nav__item">
+                    <a class="nav__link" href="#stories-desktop">STORIES</a>
+                  </li>
+                  <li class="nav__item">
+                    <a class="nav__link" href="#contact-desktop">CONTACT</a>
+                  </li>
+                </ul>
+              </nav>
             </div>
 
-            <button class="intro__button" type="button">READ MORE</button>
-          </div>
-        </article>
-
-        <section class="culture" id="stories">
-          <div class="culture__overlay"></div>
-
-          <div class="culture__content">
-            <h2 class="culture__title">Learn more<br />about our culture...</h2>
-
-            <a class="culture__play" href="#" aria-label="Play video">
+            <div class="hero__content">
               <img
-                class="culture__play-image"
-                src="../assets/Learn-more__button.png"
-                alt="Learn more"
-                width="163"
-                height="163"
+                class="hero__logo"
+                src="../assets/wood_logo@3x 1.png"
+                alt="Project logo"
+                width="169"
+                height="149"
               />
-            </a>
 
-            <p class="culture__text">
-              Duis aute irure dolor in reprehenderit in voluptate velit esse
-              cillum dolore eu fugiat nulla pariatur.
-            </p>
+              <h1 class="hero__title">Your<br />Headline<br />Here</h1>
+
+              <p class="hero__text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.
+              </p>
+            </div>
           </div>
-        </section>
-      </main>
+        </header>
 
-      <footer class="footer" id="contact">
-        <div class="footer__item footer__item--left">
-          <p class="footer__meta">123 Street,</p>
-          <p class="footer__meta">Anytown, USA 12345</p>
-          <a class="footer__mail" href="mailto:hello@website.com"
-            >hello@website.com</a
-          >
-        </div>
+        <main class="content content--desktop" id="projects-desktop">
+          <section class="intro intro--desktop" id="about-desktop">
+            <div class="intro__inner">
+              <h2 class="intro__title">
+                This is the Section Headline,<br />
+                Continues to Two Lines
+              </h2>
 
-        <div class="footer__item footer__item--center">
-          <img
-            class="footer__logo"
-            src="../assets/wood_logo@3x 1.png"
-            alt="Project logo"
-            width="55"
-            height="48"
-          />
-          <span class="footer__brand">PROJECT</span>
-        </div>
+              <p class="intro__lead">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.
+              </p>
 
-        <div class="footer__item footer__item--right">
-          <p class="footer__copy">© 2021 Project. All rights reserved</p>
-        </div>
-      </footer>
+              <div class="intro__columns">
+                <p class="intro__paragraph">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis.
+                </p>
+
+                <p class="intro__paragraph">
+                  Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </p>
+              </div>
+
+              <button class="intro__button" type="button">READ MORE</button>
+            </div>
+          </section>
+
+          <section class="culture culture--desktop" id="stories-desktop">
+            <div class="culture__inner">
+              <h2 class="culture__title">Learn more<br />about our culture...</h2>
+
+              <a class="culture__play" href="#" aria-label="Play video">
+                <img
+                  class="culture__play-image"
+                  src="../assets/Learn-more__button.png"
+                  alt="Learn more"
+                  width="163"
+                  height="163"
+                />
+              </a>
+
+              <p class="culture__text">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+              </p>
+            </div>
+          </section>
+        </main>
+
+        <footer class="footer footer--desktop" id="contact-desktop">
+          <div class="footer__inner">
+            <div class="footer__block footer__block--left">
+              <p class="footer__meta">123 Street,</p>
+              <p class="footer__meta">Anytown, USA 12345</p>
+              <a class="footer__mail" href="mailto:hello@website.com">hello@website.com</a>
+            </div>
+
+            <div class="footer__block footer__block--center">
+              <img
+                class="footer__logo"
+                src="../assets/wood_logo@3x 1.png"
+                alt="Project logo"
+                width="55"
+                height="48"
+              />
+              <span class="footer__brand">PROJECT</span>
+            </div>
+
+            <div class="footer__block footer__block--right">
+              <p class="footer__copy">© 2021 Project. All rights reserved</p>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <div class="layout layout--mobile">
+      <div class="page__wrapper page__wrapper--mobile">
+        <header class="hero hero--mobile">
+          <div class="hero__inner">
+            <div class="hero__topbar">
+              <a class="hero__brand" href="#top">PROJECT</a>
+
+              <button
+                class="burger"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+                data-mobile-burger
+              >
+                <i class="fa-solid fa-bars burger__icon" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <nav
+              class="mobile-menu"
+              id="mobile-menu"
+              aria-label="Mobile navigation"
+              data-mobile-menu
+            >
+              <ul class="mobile-menu__list">
+                <li class="mobile-menu__item">
+                  <a class="mobile-menu__link" href="#projects-mobile">PROJECTS</a>
+                </li>
+                <li class="mobile-menu__item">
+                  <a class="mobile-menu__link" href="#about-mobile">ABOUT US</a>
+                </li>
+                <li class="mobile-menu__item">
+                  <a class="mobile-menu__link" href="#stories-mobile">STORIES</a>
+                </li>
+                <li class="mobile-menu__item">
+                  <a class="mobile-menu__link" href="#contact-mobile">CONTACT</a>
+                </li>
+              </ul>
+            </nav>
+
+            <div class="hero__content">
+              <img
+                class="hero__logo"
+                src="../assets/wood_logo@3x 1.png"
+                alt="Project logo"
+                width="150"
+                height="132"
+              />
+
+              <h1 class="hero__title">Your Headline<br />Here</h1>
+
+              <p class="hero__text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.
+              </p>
+            </div>
+          </div>
+        </header>
+
+        <main class="content content--mobile" id="projects-mobile">
+          <section class="intro intro--mobile" id="about-mobile">
+            <div class="intro__inner">
+              <h2 class="intro__title">
+                This is the Section Headline,<br />
+                Continues to Two Lines
+              </h2>
+
+              <p class="intro__lead">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.
+              </p>
+
+              <div class="intro__columns">
+                <p class="intro__paragraph">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis.
+                </p>
+
+                <p class="intro__paragraph">
+                  Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </p>
+              </div>
+
+              <button class="intro__button" type="button">READ MORE</button>
+            </div>
+          </section>
+
+          <section class="culture culture--mobile" id="stories-mobile">
+            <div class="culture__inner">
+              <h2 class="culture__title">Learn more<br />about our culture...</h2>
+
+              <a class="culture__play" href="#" aria-label="Play video">
+                <img
+                  class="culture__play-image"
+                  src="../assets/Learn-more__button.png"
+                  alt="Learn more"
+                  width="143"
+                  height="143"
+                />
+              </a>
+
+              <p class="culture__text">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+              </p>
+            </div>
+          </section>
+        </main>
+
+        <footer class="footer footer--mobile" id="contact-mobile">
+          <div class="footer__inner">
+            <div class="footer__block footer__block--left">
+              <p class="footer__meta">123 Street,</p>
+              <p class="footer__meta">Anytown, USA 12345</p>
+              <a class="footer__mail" href="mailto:hello@website.com">hello@website.com</a>
+            </div>
+
+            <div class="footer__block footer__block--center">
+              <img
+                class="footer__logo"
+                src="../assets/wood_logo@3x 1.png"
+                alt="Project logo"
+                width="55"
+                height="48"
+              />
+              <span class="footer__brand">PROJECT</span>
+            </div>
+
+            <div class="footer__block footer__block--right">
+              <p class="footer__copy">© 2021 Project. All rights reserved</p>
+            </div>
+          </div>
+        </footer>
+      </div>
     </div>
 
     <script>
-      const burger = document.querySelector(".burger");
-      const mobileMenu = document.querySelector(".mobile-menu");
+      const mobileBurger = document.querySelector("[data-mobile-burger]");
+      const mobileMenu = document.querySelector("[data-mobile-menu]");
 
-      burger.addEventListener("click", () => {
-        burger.classList.toggle("burger--active");
-        mobileMenu.classList.toggle("mobile-menu--active");
-      });
+      if (mobileBurger && mobileMenu) {
+        const closeMenu = () => {
+          mobileMenu.classList.remove("mobile-menu--active");
+          mobileBurger.classList.remove("burger--active");
+          mobileBurger.setAttribute("aria-expanded", "false");
+        };
+
+        mobileBurger.addEventListener("click", () => {
+          const isOpen = mobileMenu.classList.toggle("mobile-menu--active");
+
+          mobileBurger.classList.toggle("burger--active", isOpen);
+          mobileBurger.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        mobileMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", closeMenu);
+        });
+      }
     </script>
   </body>
 </html>
