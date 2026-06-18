@@ -101,10 +101,19 @@ img {
   }
 
   .hero__top {
+    position: relative;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 32px;
+
+    .nav--desktop {
+      position: absolute;
+      left: 50%;
+      top: 20px;
+      transform: translateX(-50%);
+      z-index: 2;
+    }
   }
 
   .hero__brand {
@@ -121,7 +130,6 @@ img {
     gap: 18px;
     text-align: center;
 
-    /* center vertically within the hero by using auto margins */
     margin: auto 0;
   }
 
@@ -195,7 +203,6 @@ img {
 }
 
 .intro--desktop {
-  /* make intro full-bleed like the hero, inner content stays constrained */
   width: 100vw;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
@@ -276,8 +283,6 @@ img {
       no-repeat;
   color: $color-white;
   overflow: hidden;
-
-  /* full-bleed background like hero */
   width: 100vw;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
@@ -327,8 +332,6 @@ img {
 .footer--desktop {
   background: $color-black;
   color: $color-white;
-
-  /* footer full-bleed */
   width: 100vw;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);

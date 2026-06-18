@@ -91,7 +91,6 @@ img {
   align-items: center;
   gap: 18px;
   text-align: center;
-  /* center vertically within the hero by using auto margins */
   margin: auto 0;
 }
 .hero--desktop .hero__logo {
@@ -155,7 +154,6 @@ img {
 }
 
 .intro--desktop {
-  /* make intro full-bleed like the hero, inner content stays constrained */
   width: 100vw;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
@@ -224,7 +222,6 @@ img {
   background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../../assets/pexels-tima-miroshnichenko-6790037 1.png") center/cover no-repeat;
   color: #fff;
   overflow: hidden;
-  /* full-bleed background like hero */
   width: 100vw;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
@@ -270,7 +267,6 @@ img {
 .footer--desktop {
   background: #000;
   color: #fff;
-  /* footer full-bleed */
   width: 100vw;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);

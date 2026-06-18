@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Final Project — Presentation (8 slides)</title>
+<style>
+  @page{ size:1280px 720px; margin:0; }
+  :root{
+    --bg:#0f1420; --bg2:#161d2e; --card:#1b2335; --line:#2c3650;
+    --accent:#e9dac6; --brown:#c98b63; --text:#e7ecf5; --muted:#9aa6bd;
+    --code:#0c111c; --green:#7fd1a6; --blue:#7fb3ff; --pink:#e88fb8; --yellow:#e5c07b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#0a0e16;color:var(--text);
+    font-family:"Segoe UI",Roboto,Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .slide{
+    width:1280px;height:720px;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,var(--bg) 0%,var(--bg2) 100%);
+    padding:60px 70px;display:flex;flex-direction:column;
+    page-break-after:always;border-bottom:1px solid #000;
+  }
+  .slide::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;
+    background:linear-gradient(90deg,var(--accent),var(--brown))}
+  .kicker{color:var(--brown);font-size:16px;font-weight:700;letter-spacing:.28em;
+    text-transform:uppercase;margin-bottom:14px}
+  h1{font-size:60px;line-height:1.05;letter-spacing:-.5px;margin-bottom:18px}
+  h2{font-size:38px;line-height:1.1;margin-bottom:22px}
+  p.lead{font-size:22px;color:var(--muted);line-height:1.5;max-width:900px}
+  ul.bul{list-style:none;display:flex;flex-direction:column;gap:13px;margin-top:4px}
+  ul.bul li{font-size:20px;line-height:1.38;padding-left:32px;position:relative;color:#dce3f0}
+  ul.bul li::before{content:"▸";position:absolute;left:0;color:var(--brown);font-size:19px}
+  ul.bul li b{color:#fff}
+  .tag{color:var(--blue)} .str{color:var(--green)} .prop{color:var(--pink)}
+  .com{color:#5d6b85;font-style:italic} .kw{color:var(--yellow)} .var{color:#f2a060}
+  pre{background:var(--code);border:1px solid var(--line);border-radius:12px;
+    padding:20px 22px;font-family:"Cascadia Code","Consolas",monospace;
+    font-size:15px;line-height:1.5;color:#cdd6e6;overflow:hidden;white-space:pre}
+  .cap{color:var(--muted);font-size:14px;margin:0 2px 8px;letter-spacing:.04em}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+  .card h3{font-size:20px;margin-bottom:6px;color:#fff}
+  .card p{font-size:15px;color:var(--muted);line-height:1.4}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+  .chip{background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:8px 16px;font-size:15px;color:#dce3f0}
+  .chip b{color:var(--brown)}
+  .foot{position:absolute;bottom:24px;left:70px;right:70px;display:flex;
+    justify-content:space-between;font-size:14px;
+    border-top:1px solid #ffffff10;padding-top:11px;color:#6b7790}
+  .center{flex:1;display:flex;flex-direction:column;justify-content:center}
+  .badge{display:inline-block;background:#ffffff0d;border:1px solid var(--line);
+    border-radius:999px;padding:8px 20px;font-size:15px;color:var(--muted);
+    letter-spacing:.2em;text-transform:uppercase;margin-bottom:26px}
+  .two{display:flex;gap:36px;align-items:flex-start;flex:1;min-height:0}
+  .two .txt{flex:1.05} .two .codec{flex:1.2;min-width:0}
+  .tree{font-family:"Cascadia Code",monospace;font-size:16px;line-height:1.7;color:#cdd6e6}
+  .tree .d{color:var(--blue)} .tree .c{color:#5d6b85}
+  .note{margin-top:14px;font-size:16px;color:var(--muted);background:#ffffff08;
+    border-left:3px solid var(--brown);padding:11px 16px;border-radius:0 8px 8px 0}
+  .note b{color:#dce3f0}
+</style>
+</head>
+<body>
+
+<!-- 1. TITLE -->
+<div class="slide">
+  <div class="center">
+    <div class="badge">Fundamentals of Web Development · Final Project</div>
+    <div class="kicker">Live Presentation</div>
+    <h1>Responsive Landing Page<br>built with HTML &amp; Sass</h1>
+    <p class="lead">Semantic HTML · BEM · Flexbox &amp; Grid · Mobile burger menu ·
+    CSS animations · Sass → CSS build</p>
+  </div>
+  <div class="foot"><span>Final Project</span><span>Samir · 2026</span></div>
+</div>
+
+<!-- 2. INTRO + STRUCTURE -->
+<div class="slide">
+  <div class="kicker">Introduction</div>
+  <h2>The task &amp; project structure</h2>
+  <div class="two">
+    <div class="txt">
+      <ul class="bul">
+        <li><b>Goal:</b> turn a provided design into a fully responsive page — desktop + mobile from one codebase.</li>
+        <li><b>7 stages:</b> Setup · Markup · Styling · Mobile · Animation · Sass→CSS · Verify.</li>
+        <li>Semantic HTML, styled with Sass, cleaned with Stylelint &amp; Prettier.</li>
+        <li><b>node_modules</b> excluded via <b>.gitignore</b>.</li>
+      </ul>
+    </div>
+    <div class="codec">
+      <div class="cap">Folder tree</div>
+      <pre class="tree"><span class="d">src/</span>
+├─ index.html      <span class="c"># desktop + mobile</span>
+├─ <span class="d">styles/</span>
+│  ├─ style.scss   <span class="c"># desktop</span>
+│  └─ mobile.scss  <span class="c"># @media</span>
+├─ <span class="d">dist/</span>
+│  ├─ style.css
+│  └─ style.min.css
+└─ <span class="d">assets/</span>       <span class="c"># images</span></pre>
+    </div>
+  </div>
+  <div class="foot"><span>1 · Intro &amp; structure</span><span>Setup — 20 pts</span></div>
+</div>
+
+<!-- 3. SEMANTIC HTML + BEM -->
+<div class="slide">
+  <div class="kicker">Markup</div>
+  <h2>Semantic HTML + BEM</h2>
+  <div class="two">
+    <div class="codec">
+      <pre><span class="tag">&lt;header</span> <span class="prop">class</span>=<span class="str">"hero hero--desktop"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;nav</span> <span class="prop">class</span>=<span class="str">"nav nav--desktop"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;ul</span> <span class="prop">class</span>=<span class="str">"nav__list"</span><span class="tag">&gt;</span>
+      <span class="tag">&lt;li</span> <span class="prop">class</span>=<span class="str">"nav__item"</span><span class="tag">&gt;</span>
+        <span class="tag">&lt;a</span> <span class="prop">class</span>=<span class="str">"nav__link nav__link--active"</span>
+           <span class="prop">href</span>=<span class="str">"#about"</span><span class="tag">&gt;</span>ABOUT US<span class="tag">&lt;/a&gt;</span>
+      <span class="tag">&lt;/li&gt;</span>
+    <span class="tag">&lt;/ul&gt;</span>
+  <span class="tag">&lt;/nav&gt;</span>
+  <span class="tag">&lt;h1</span> <span class="prop">class</span>=<span class="str">"hero__title"</span><span class="tag">&gt;</span>Your<span class="tag">&lt;br&gt;</span>Headline<span class="tag">&lt;/h1&gt;</span>
+<span class="tag">&lt;/header&gt;</span></pre>
+    </div>
+    <div class="txt">
+      <ul class="bul">
+        <li><b>Semantic tags:</b> header, nav, main, article, section, footer.</li>
+        <li><b>Menu</b> on nav / ul / li / a; headline split with <b>&lt;br&gt;</b>.</li>
+        <li><b>BEM:</b> block__element--modifier → <b>nav__link--active</b>.</li>
+      </ul>
+      <div class="note"><b>Play</b> button uses ▶ (<span class="str">&amp;#9654;</span>);
+      <b>email</b> is a <span class="str">mailto:</span> link that opens the mail app.</div>
+    </div>
+  </div>
+  <div class="foot"><span>2 · HTML &amp; BEM</span><span>Markup — 40 pts</span></div>
+</div>
+
+<!-- 4. SASS -->
+<div class="slide">
+  <div class="kicker">Styling</div>
+  <h2>Sass: variables, mixins, nesting</h2>
+  <div class="two">
+    <div class="codec">
+      <pre><span class="com">// variables — one source of truth</span>
+<span class="var">$color-brown</span>: <span class="str">#7a4f3a</span>;
+<span class="var">$font-title</span>: <span class="str">"Russo One"</span>, sans-serif;
+
+<span class="com">// reusable mixin with a parameter</span>
+<span class="kw">@mixin</span> container(<span class="var">$width</span>: 1200px) {
+  width: min(100%, <span class="var">$width</span>);
+  margin: 0 auto;
+}
+
+<span class="prop">.intro--desktop</span> {        <span class="com">// nesting</span>
+  <span class="prop">.intro__button</span> {
+    <span class="prop">&amp;:hover</span> { transform: rotate(-8deg); }
+  }
+}</pre>
+    </div>
+    <div class="txt">
+      <ul class="bul">
+        <li><b>Variables</b> for repeated colours &amp; fonts — change once.</li>
+        <li><b>Mixins</b> (<b>container</b>, <b>center-column</b>) for repeated rule sets, used via <span class="str">@include</span>.</li>
+        <li><b>Nested selectors</b> with <span class="str">&amp;</span> mirror the BEM structure.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>3 · Sass</span><span>Styling — 70 pts</span></div>
+</div>
+
+<!-- 5. LAYOUT + HOVER -->
+<div class="slide">
+  <div class="kicker">Styling</div>
+  <h2>Layout: Flexbox, Grid &amp; hover</h2>
+  <div class="two">
+    <div class="txt">
+      <ul class="bul">
+        <li><b>Flexbox</b> — hero &amp; menu (items in a row/column).</li>
+        <li><b>CSS Grid</b> — two text columns in intro, three blocks in footer.</li>
+        <li><b>Menu hover:</b> link reacts; active link gets an underline bar via <span class="str">::after</span>.</li>
+        <li>Desktop design targets screens <b>≥ 1200px</b>.</li>
+      </ul>
+    </div>
+    <div class="codec">
+      <pre><span class="prop">.intro__columns</span> {
+  display: <span class="kw">grid</span>;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 34px;
+}
+
+<span class="prop">.nav__link:hover</span> { opacity: .8; }
+
+<span class="prop">.nav__link--active::after</span> {
+  content: <span class="str">""</span>;
+  position: absolute; bottom: -16px;
+  width: 80px; height: 2px;
+  background: #fff;
+}</pre>
+    </div>
+  </div>
+  <div class="foot"><span>4 · Layout &amp; hover</span><span>Styling — 70 pts</span></div>
+</div>
+
+<!-- 6. MOBILE + BURGER -->
+<div class="slide">
+  <div class="kicker">Mobile version</div>
+  <h2>Responsive layout &amp; burger menu</h2>
+  <div class="two">
+    <div class="codec">
+      <pre><span class="com">// mobile.scss — separate media-query file</span>
+<span class="kw">@media</span> (width &lt;= 600px) {
+  <span class="prop">.layout--desktop</span> { display: none; }
+  <span class="prop">.layout--mobile</span>  { display: block; }
+  <span class="prop">.mobile-menu</span> {
+    opacity: 0; visibility: hidden;
+    <span class="prop">&amp;--active</span> { opacity: 1; visibility: visible; }
+  }
+}
+
+<span class="com">// burger toggle — vanilla JS</span>
+burger.<span class="kw">addEventListener</span>(<span class="str">"click"</span>, () =&gt; {
+  menu.classList.toggle(<span class="str">"mobile-menu--active"</span>);
+});</pre>
+    </div>
+    <div class="txt">
+      <ul class="bul">
+        <li>Two layouts in markup; the <b>media query</b> swaps which one shows.</li>
+        <li>All responsive rules live in a separate <b>mobile.scss</b>.</li>
+        <li><b>Burger:</b> JS toggles <b>mobile-menu--active</b> and updates <b>aria-expanded</b>.</li>
+        <li>Menu fades in as an overlay; tapping a link closes it.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>5 · Mobile &amp; burger</span><span>Mobile — 35 pts</span></div>
+</div>
+
+<!-- 7. ANIMATION + TOOLS -->
+<div class="slide">
+  <div class="kicker">Animation &amp; build</div>
+  <h2>Animation + Sass → CSS pipeline</h2>
+  <div class="two">
+    <div class="codec">
+      <pre><span class="com">// hover transforms</span>
+<span class="prop">.intro__button:hover</span> { transform: rotate(-8deg); }
+<span class="prop">.culture__play:hover</span> { transform: scale(1.08); }
+
+<span class="com">// infinite logo animation</span>
+<span class="prop">.hero__logo</span>   { animation: logo-zoom 5s infinite; }
+<span class="prop">.footer__logo</span> { animation: logo-rotate 9s linear infinite; }
+
+<span class="kw">@keyframes</span> logo-rotate {
+  from { transform: rotate(0); }
+  to   { transform: rotate(360deg); }
+}</pre>
+    </div>
+    <div class="txt">
+      <ul class="bul">
+        <li><b>Hover:</b> READ MORE rotates, play button scales up.</li>
+        <li><b>Logo</b> runs an <b>infinite</b> zoom + rotate via <span class="str">@keyframes</span>.</li>
+        <li>Sass compiles to <b>style.css</b> + <b>style.min.css</b>.</li>
+      </ul>
+      <div class="chips">
+        <span class="chip"><b>Sass</b></span><span class="chip"><b>PostCSS</b></span>
+        <span class="chip"><b>Autoprefixer</b></span><span class="chip"><b>cssnano</b></span>
+        <span class="chip"><b>Stylelint</b></span><span class="chip"><b>Prettier</b></span>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>6 · Animation &amp; tools</span><span>Animation 25 · Build 60</span></div>
+</div>
+
+<!-- 8. CONCLUSION -->
+<div class="slide">
+  <div class="kicker">Conclusion</div>
+  <h2>Recap</h2>
+  <div class="grid2" style="margin-top:4px">
+    <div class="card"><h3>✓ Semantic HTML + BEM</h3><p>Accessible landmarks, clean class naming.</p></div>
+    <div class="card"><h3>✓ Sass styling</h3><p>Variables, mixins, nesting, Flexbox &amp; Grid.</p></div>
+    <div class="card"><h3>✓ Responsive</h3><p>Desktop + mobile with a working burger menu.</p></div>
+    <div class="card"><h3>✓ Animation</h3><p>Hover transforms + infinite logo keyframes.</p></div>
+    <div class="card"><h3>✓ Tooling</h3><p>PostCSS, Autoprefixer, cssnano, Stylelint, Prettier.</p></div>
+    <div class="card"><h3>✓ Delivered</h3><p>Clean, minified CSS pushed to the repository.</p></div>
+  </div>
+  <p class="lead" style="margin-top:22px;font-size:23px;color:#fff">Thank you — I'm happy to answer your questions.</p>
+  <div class="foot"><span>7 · Conclusion</span><span>Final Project</span></div>
+</div>
+
+</body>
+</html>
